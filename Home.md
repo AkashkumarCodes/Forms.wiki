@@ -1,4 +1,4 @@
-# Login Page for GitHub
+# Login Page
 
 This is a simple HTML login page that you can use as a template for creating a login interface on your GitHub repository. Below is a brief description of the page's structure and functionality.
 
