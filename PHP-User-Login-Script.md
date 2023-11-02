@@ -49,3 +49,24 @@ if ($con->connect_error) {
     $con->close();
 }
 ?>
+
+
+## Usage
+
+To use this PHP script for user login, follow these steps:
+
+1. **Customize the Database Connection Parameters**: Modify the database connection parameters (`$host`, `$user`, `$pass`, and `$dbname`) in the script to match your specific database configuration.
+
+2. **Create an HTML Login Form**: Ensure that you have an HTML login form within your project. This form should collect user input for email and password. Make sure the form submits user data to this PHP script by setting the `action` attribute of the form tag to point to this script. For example:
+    ```html
+    <form action="login.php" method="post">
+    ```
+
+3. **Perform User Authentication**: This script connects to the database and validates the user's email and password against the "registration" table. Update the table name and column names in the SQL query as needed to match your database structure.
+
+4. **Handle Login Outcomes**: Depending on the login outcome, the script will display a message to the user. If the login is successful, you can add code to redirect the user to their profile or dashboard. If the login fails, an "Invalid Email or Password" message is displayed.
+
+5. **Enhance Security**: Ensure that you implement proper security measures to protect against security vulnerabilities. It's crucial to sanitize and validate user input as needed to prevent issues like SQL injection. Additionally, consider implementing password hashing for improved security. Storing plaintext passwords is not recommended for security reasons.
+
+You can paste this content into your GitHub repository's README or a dedicated wiki page for clear and organized documentation.
+
