@@ -1,4 +1,4 @@
-# HTML User Registration Page for GitHub
+# HTML User Registration Page 
 
 This HTML user registration page is a template designed for user registration and serves as a starting point for building a registration system on your GitHub repository. Below is a detailed description of the page's structure and functionality.
 
