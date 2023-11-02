@@ -1,4 +1,4 @@
-# PHP User Registration Script for GitHub
+# PHP User Registration Script
 
 This PHP script is designed to handle user registration and is meant to be used as part of your GitHub project for managing user data. Below is an explanation of the script's purpose and functionality.
 
