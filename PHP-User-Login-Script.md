@@ -68,5 +68,4 @@ To use this PHP script for user login, follow these steps:
 
 5. **Enhance Security**: Ensure that you implement proper security measures to protect against security vulnerabilities. It's crucial to sanitize and validate user input as needed to prevent issues like SQL injection. Additionally, consider implementing password hashing for improved security. Storing plaintext passwords is not recommended for security reasons.
 
-You can paste this content into your GitHub repository's README or a dedicated wiki page for clear and organized documentation.
 
